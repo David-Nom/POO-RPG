@@ -1,0 +1,8 @@
+{
+    "name": "david/rpg",
+    "autoload": {
+        "psr-4": {
+            "Rpg\\": "src/"
+        }
+    }
+}
